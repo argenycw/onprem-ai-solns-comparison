@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Audit Analyst"
+  short_description: "Evidence-led security audits and incident analysis"
+  default_prompt: "Use $security-audit to assess this security scenario and propose verifiable controls."

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.venv/
+data/*
+!data/.gitkeep
+!data/README.md
+.env
+.agents/
+models/*.gguf
